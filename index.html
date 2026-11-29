@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CHICO PARK</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101827;
+  color: white;
+}
+header {
+  background: #17243a;
+  padding: 25px 15px;
+  text-align: center;
+}
+header h1 { margin: 0; color: #38bdf8; }
+header p { color: #bdc9d8; }
+main { max-width: 900px; margin: auto; padding: 20px; }
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.card, .place {
+  background: #1d2b42;
+  padding: 18px;
+  border-radius: 12px;
+  text-align: center;
+}
+.card strong { display: block; font-size: 28px; }
+h2 { margin-top: 30px; }
+.places {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.place { border: 1px solid #33445e; }
+.free { color: #4ade80; }
+.busy { color: #fb7185; }
+.special { color: #60a5fa; }
+footer { text-align: center; padding: 25px; color: #9ca3af; }
+@media (max-width: 450px) {
+  .stats { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>CHICO PARK</h1>
+  <p>Controlo inteligente de parque de estacionamento</p>
+</header>
+<main>
+  <h2>Disponibilidade do parque</h2>
+  <section class="stats">
+    <div class="card">Total<strong>10</strong></div>
+    <div class="card">Livres<strong class="free">7</strong></div>
+    <div class="card">Ocupados<strong class="busy">3</strong></div>
+  </section>
+  <h2>Lugares de estacionamento</h2>
+  <section class="places">
+    <div class="place"><h3>Lugar 01</h3><span class="free">Livre</span></div>
+    <div class="place"><h3>Lugar 02</h3><span class="busy">Ocupado</span></div>
+    <div class="place"><h3>Lugar 03</h3><span class="free">Livre</span></div>
+    <div class="place"><h3>Lugar 04</h3><span class="special">PMR</span></div>
+    <div class="place"><h3>Lugar 05</h3><span class="special">Elétrico</span></div>
+    <div class="place"><h3>Lugar 06</h3><span class="busy">Ocupado</span></div>
+    <div class="place"><h3>Lugar 07</h3><span class="free">Livre</span></div>
+    <div class="place"><h3>Lugar 08</h3><span class="busy">Ocupado</span></div>
+    <div class="place"><h3>Lugar 09</h3><span class="special">PMR</span></div>
+    <div class="place"><h3>Lugar 10</h3><span class="special">Elétrico</span></div>
+  </section>
+</main>
+<footer>CHICO PARK · Projeto PAP · 12.º TIE</footer>
+</body>
+</html>
