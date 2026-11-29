@@ -194,7 +194,7 @@ footer {
 
     <div class="place">
       <h3>Lugar 07</h3>
-      <span class="status green">● Livre</span>
+      <span class="status red">● OCUPADO</span>
     </div>
 
     <div class="place">
