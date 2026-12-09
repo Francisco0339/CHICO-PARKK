@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CHICO PARK</title>
+<title>FRANÇA PARK</title>
 
 <style>
 * {
@@ -133,7 +133,7 @@ footer {
 <body>
 
 <header>
-  <h1>CHICO PARK</h1>
+  <h1>FRANÇA PARK</h1>
   <p>Sistema inteligente de controlo de estacionamento</p>
 </header>
 
@@ -225,7 +225,7 @@ footer {
 </main>
 
 <footer>
-  CHICO PARK · Projeto PAP · 12.º TIE
+  FRANÇA PARK· Projeto PAP · 12.º TIE
   <p>Controlo inteligente de estacionamento</p>
 </footer>
 
